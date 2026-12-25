@@ -214,8 +214,6 @@ We recognize that detecting anomalies in recorded audio is different from preven
 
 Looking back, our project began with a question about whether machine sounds could reveal equipment faults. It ultimately led us to a broader question: **how can we turn statistical predictions into reliable, accessible, and economically practical tools that support everyday operational decisions?**
 
-**Project sources:** [Original collaborative repository](https://github.com/Sahmey2004/Machine-Fault-Detection) · [Technical notes](docs/technical-notes.md). Quan Tran is also credited as a co-author of the accompanying team report. The original team's code and model results are preserved; the supplemental portfolio analysis of saved results was prepared with AI assistance and does not represent newly trained models.
-
 ## License
 
 The original code is distributed under the [MIT License](LICENSE), preserving its copyright notice. The DCASE audio dataset is not included and is governed by its own distribution terms.
