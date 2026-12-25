@@ -32,4 +32,4 @@ For a production pilot, track missed faults, false alerts per asset-day, time be
 
 ## Data and citations
 
-- DCASE 2020 Task 2: https://dcase.community/challenge2020/task2-unsupervised-detection-of-anomalous-sounds](https://zenodo.org/records/3678171
+- DCASE 2020 Task 2: https://zenodo.org/records/3678171
