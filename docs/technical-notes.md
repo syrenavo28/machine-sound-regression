@@ -43,6 +43,4 @@ The portfolio extension was prepared with AI assistance for the portfolio copy, 
 
 ## Data and citations
 
-- DCASE 2020 Task 2: https://dcase.community/challenge2020/task2-unsupervised-detection-of-anomalous-sounds
-- Original project: https://github.com/Sahmey2004/Machine-Fault-Detection
-- BUSA 310 team report, *Acoustic Machine Learning for Industrial Fault Detection: Business Value, Market Opportunity, and Deployment Economics*, Spring 2026.
+- DCASE 2020 Task 2: https://dcase.community/challenge2020/task2-unsupervised-detection-of-anomalous-sounds](https://zenodo.org/records/3678171
