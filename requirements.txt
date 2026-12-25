@@ -1,0 +1,14 @@
+# Original pipeline and report generation
+librosa==0.11.0
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+imbalanced-learn
+matplotlib
+tqdm
+scipy
+seaborn
+reportlab
+Pillow

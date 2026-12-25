@@ -1,0 +1,9 @@
+Machine,Model,cross_machine,random_split,auc_change,auc_drop
+fan,XGBoost,0.8619,0.9621,-0.1002,0.1002
+fan,Random Forest,0.8364,0.9137,-0.0773,0.0773
+fan,Logistic Regression,0.4910,0.7869,-0.2959,0.2959
+fan,Isolation Forest (unsup.),0.4418,0.4969,-0.0551,0.0551
+pump,Logistic Regression,0.7062,0.9378,-0.2316,0.2316
+pump,XGBoost,0.5713,0.9656,-0.3943,0.3943
+pump,Random Forest,0.5633,0.9441,-0.3808,0.3808
+pump,Isolation Forest (unsup.),0.4093,0.6049,-0.1956,0.1956

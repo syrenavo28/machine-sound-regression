@@ -1,0 +1,7 @@
+machine,split,label,recordings
+fan,test,0,400
+fan,test,1,1475
+fan,train,0,3675
+pump,test,0,400
+pump,test,1,456
+pump,train,0,3349
