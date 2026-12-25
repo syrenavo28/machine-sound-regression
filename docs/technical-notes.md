@@ -1,12 +1,5 @@
 # Technical notes and provenance
 
-## Original artifacts
-
-Source repository: https://github.com/Sahmey2004/Machine-Fault-Detection  
-Snapshot commit: `3c816b56cc352a581b5b606c1edaca4e7abeaa0a`.
-
-All original Python scripts, CSV outputs, charts, license and nested README are preserved unchanged. A copy of the original root README is retained at [original-repository-readme.md](original-repository-readme.md). The replacement root README, dependency lists and portfolio analytics scripts were prepared for this portfolio copy. The supplemental script uses the original saved scores, not the original raw audio.
-
 ## Evidence map
 
 | Evidence | Source |
@@ -36,10 +29,6 @@ A random split asks whether a model can classify held-out recordings from machin
 SMOTE is applied to training data prior to scaling in the existing supervised pipeline. That prevents held-out data contamination, but distance-based resampling can be affected by heterogeneous feature scales. Evaluating scaling before SMOTE inside a training-only pipeline is a useful follow-up.
 
 For a production pilot, track missed faults, false alerts per asset-day, time between alert and verified failure, technician workload, downtime and maintenance cost. Estimate savings only after measuring these effects and accounting for installation, recurring costs, and operational changes.
-
-## Supplemental script
-
-The portfolio extension was prepared with AI assistance for the portfolio copy, using published outputs supplied by the team. It checks the expected model/split keys and metric ranges, computes the exact ROC-AUC change for each model, verifies dataset counts, and plots the result and a simple cost sensitivity scenario. Re-run with `python portfolio/analyze_results.py` after installing `portfolio/requirements.txt`. It does not produce new model performance evidence.
 
 ## Data and citations
 
